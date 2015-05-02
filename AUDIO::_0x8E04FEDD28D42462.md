@@ -8,38 +8,38 @@ Any Ped, char *Speech, int SpeechType
 
 **Taxi related**
 
-        sub_21CD(A_0, "TAXID_WHERE_TO", 7);
-	Line 893:             sub_21CD(A_0, "TAXID_BEGIN_JOURNEY", 7);
-	Line 898:             sub_21CD(A_0, "TAXID_BANTER", 24);
-	Line 903:             sub_21CD(A_0, "TAXID_ARRIVE_AT_DEST", 7);
-	Line 908:             sub_21CD(A_0, "TAXID_CLOSE_AS_POSS", 7);
-	Line 913:             sub_21CD(A_0, "TAXID_NO_MONEY", 7);
-	Line 928:                     sub_21CD(PLAYER::PLAYER_PED_ID(), "TAXI_CHANGE_DEST", 7);
-	Line 946:                 sub_21CD(A_0, "TAXID_CHANGE_DEST", 7);
-	Line 951:                 sub_21CD(A_0, "TAXID_RUN_AWAY", 7);
-	Line 956:                 sub_21CD(A_0, "TAXID_GET_OUT_EARLY", 7);
-	Line 961:                 sub_21CD(A_0, "TAXID_TRASHED", 7);
-	Line 968:                     sub_21CD(A_0, "TAXID_AFFORD_PART_JOURNEY", 7);
-	Line 975:                 sub_21CD(A_0, "TAXID_TAKE_FIRST_CAB", 7);
-	Line 997:                         sub_21CD(PLAYER::PLAYER_PED_ID(), "TAXI_STEP_ON_IT", 7);
-	Line 1007:                     sub_21CD(A_0, "TAXID_SPEED_UP", 7);
-	Line 1019:                         sub_21CD(PLAYER::PLAYER_PED_ID(), "THANKS", 7);
-	Line 1048:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_VIBE", 7);
-	Line 1051:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_LRR", 7);
-	Line 1054:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_JNR", 7);
-	Line 1057:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_MASSIVEB", 7);
-	Line 1060:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_K109", 7);
-	Line 1063:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_WKTT", 7);
-	Line 1066:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_LCHC", 7);
-	Line 1069:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_JOURNEY", 7);
-	Line 1072:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_FUSION", 7);
-	Line 1075:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_BEAT", 7);
-	Line 1078:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_BROKER", 7);
-	Line 1081:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_VLADIVOSTOK", 7);
-	Line 1084:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_PLR", 7);
-	Line 1087:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_SANJUAN", 7);
-	Line 1090:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_FRANCOIS", 7);
-	Line 1093:                             sub_21CD(PLAYER::PLAYER_PED_ID(), "RADIO_REQ_CLASSICS", 7);
+            TAXID_WHERE_TO
+    TAXID_BEGIN_JOURNEY
+    TAXID_BANTER
+    TAXID_ARRIVE_AT_DEST
+    TAXID_CLOSE_AS_POSS
+    TAXID_NO_MONEY
+    TAXI_CHANGE_DEST
+    TAXID_CHANGE_DEST
+    TAXID_RUN_AWAY
+    TAXID_GET_OUT_EARLY
+    TAXID_TRASHED
+	TAXID_AFFORD_PART_JOURNEY
+    TAXID_TAKE_FIRST_CAB
+	TAXI_STEP_ON_IT
+	TAXID_SPEED_UP
+	THANKS
+    RADIO_REQ_VIBE
+    RADIO_REQ_LRR
+    RADIO_REQ_JNR
+    RADIO_REQ_MASSIVEB
+    RADIO_REQ_K109
+    RADIO_REQ_WKTT
+    RADIO_REQ_LCHC
+    RADIO_REQ_JOURNEY
+    RADIO_REQ_FUSION
+    RADIO_REQ_BEAT
+    RADIO_REQ_BROKER
+    RADIO_REQ_VLADIVOSTOK
+    RADIO_REQ_PLR
+    RADIO_REQ_SANJUAN
+    RADIO_REQ_FRANCOIS
+    RADIO_REQ_CLASSICS
 
 ### int SpeechType
 
