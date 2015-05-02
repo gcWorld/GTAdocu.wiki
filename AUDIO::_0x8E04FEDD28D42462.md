@@ -1,3 +1,5 @@
+(AUDIO::_0x5C57B85D)
+
 # Parameters
 Any Ped, Any p1, int SpeechType
 
