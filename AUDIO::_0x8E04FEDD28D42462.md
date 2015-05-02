@@ -2,7 +2,8 @@
 Any p0, Any p1, int SpeechType
 
 ### int SpeechType
-case 0:
+
+        case 0:
             return "SPEECH_PARAMS_STANDARD";
         case 1:
             return "SPEECH_PARAMS_ALLOW_REPEAT";
