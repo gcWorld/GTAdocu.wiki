@@ -1,5 +1,5 @@
 # Parameters
-Any p0, Any p1, int SpeechType
+Any Ped, Any p1, int SpeechType
 
 ### int SpeechType
 
