@@ -1,3 +1,5 @@
+## AUDIO::PLAY_POLICE_REPORT(char* reportName, float p1)
+
 ### Report Names
 
     SCRIPTED_SCANNER_REPORT_AH_MUGGING_01
