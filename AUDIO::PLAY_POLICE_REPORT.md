@@ -5,7 +5,7 @@
     SCRIPTED_SCANNER_REPORT_AH_MUGGING_01
     SCRIPTED_SCANNER_REPORT_AH_3B_01
     SCRIPTED_SCANNER_REPORT_AH_PREP_01 - Grand theft auto at davis fire department - suspect fleeing in firetruck
-    SCRIPTED_SCANNER_REPORT_AH_PREP_02
+    SCRIPTED_SCANNER_REPORT_AH_PREP_02 - attention all davis units - report of 5O3 suspect last seen in firetruck 
     SCRIPTED_SCANNER_REPORT_ARMENIAN_1_02
     SCRIPTED_SCANNER_REPORT_ARMENIAN_1_01
     SCRIPTED_SCANNER_REPORT_ASS_BUS_01
